@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hotel</title>
+</head>
+
+<body>
+    <form action="destino.js" method="post">
+        <h1>HOTEL Goates</h1>
+        <h2>Buenas noches,me podria dar sus datos para anotarlo como cliente de Goates</h2>
+        <fieldset>
+            <legend>Datos Personales</legend>
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" id="nombre">
+
+            <label for="apellido">Apellido</label>
+            <input type="text" name="apellido" id="apellido">
+        </fieldset>
+        <fieldset>
+            <div>
+                <label for="huéspedes">Ingrese la cantidad de huéspedes</label>
+                <input type="number" name="huéspedes" id="huéspedes" min="1">
+            </div>
+            <label for="fechallegada">Fecha de entrada al hotel </label>
+            <input type="date" name="entrada" id="entrada">
+            <div>
+                <label for="fechasalida">Fecha de salida del hotel </label>
+                <input type="date" name="salida" id="salida">
+            </div>
+        </fieldset>
+        <fieldset>
+            <h3>Seleccione la habitacion</h3>
+
+            <label for="habitacion">Seleccione la habitacion que vaya a alquilar</label>
+            <select name="habitacion" id="habitacion">
+                <option value="">Seleccione las habitación </option>
+                <option value="habitación">Individual</option>
+                <option value="habitación">Doble</option>
+                <option value="habitación">Suite</option>
+            </select>
+        </fieldset>
+        <FIeldset>
+            <p>Sugerencias que tendriamos que tener en cuenta sobre su familia o usted sobre su alimentacion </p>
+            <legend>Comentario / Sugerencia</legend>
+            <label for="mensaje">Ingrese la sugerencia</label>
+            <textarea name="mensaje" id="mensaje" cols="50" rows="10"></textarea>
+        </FIeldset>
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+
+</html>

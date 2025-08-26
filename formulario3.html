@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>conctacto empreasarial</title>
+</head>
+
+<body>
+    <form action="destino.js" method="post">
+        <h1>Mostaza</h1>
+        <div>
+            <p>Bienvenidos a MOSTAZA, la mejor comida rapida de Argentina</p>
+            <a href="https://www.mostazaweb.com.ar/"><img src="./imagen/Mostaza_Logo.jpg" width="300"></a>
+        </div>
+        <P>Ingrese los datos para su tarjeta</P>
+        <ol>
+            <li>Nombre</li>
+            <li>Apellido</li>
+            <li>Correo</li>
+            <li>Dni</li>
+        </ol>
+        <fieldset>  
+            <legend>Datos Personales</legend>
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" id="nombre">
+
+            <label for="apellido">Apellido</label>
+            <input type="text" name="apellido" id="apellido">
+
+            <label for="correo">Correo</label>
+            <input type="text" name="correo" id="correo">
+
+            <label for="dni">DNI</label>
+            <input type="text" name="dni" id="dni">
+        </fieldset>
+
+        <FIeldset>
+            <label for="Asunto del mensaje">Busqueda de trabajo</label>
+            <input type="checkbox" name="asunto" id="asunto">
+
+            <label for="Asunto del mensaje">Brindar informacion sobres estadisticas comerciales</label>
+            <input type="checkbox" name="asunto1" id="asunto1">
+
+            <label for="Asunto del mensaje">Quejas</label>
+            <input type="checkbox" name="asunto2" id="asunto2">
+
+            <p>Porque esta interesado en comunicarse con la empresa</p>
+            <legend>Comentario</legend>
+            <label for="mensaje">Ingrese la informacion de quiera brindar</label>
+            <textarea name="mensaje" id="mensaje" cols="40" rows="10"></textarea>
+        </FIeldset>
+        <div>
+            <label for="archivo">Subir un archivo</label>
+            <input type="file" name="archivo" id="archivo">
+        </div>
+        <input type="submit" value="CONTACTO">
+
+    </form>
+</body>
+
+</html>

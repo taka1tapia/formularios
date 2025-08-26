@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formularios</title>
+</head>
+
+<body>
+    <h1>formularios</h1>
+    <h2>input</h2>
+    <p>nos sirve para introducir valores. es decir, entrada de datos.</p>
+    <p>tenemos diferentes inputs, cada uno depende de dato a ingresar.</p>
+    <p>nombre apellido, domicilio, dni, edad, email, telefono</p>
+    <p>tipos de entrada</p>
+    <h3>atributo type</h3>
+    <p>definir el tipo de entrada de datos que vamos a utilizar en el input</p>
+    <ul>
+        <li>text:me sirve para agregar un texto breve (breve) ej nombre, apellido</li>
+    </ul>
+    <form action="destino.js" method="post">
+        <label for="nombre">ingrese su nombre</label>
+        <input type="text" name="nombre" id="nombre">
+
+        <label for="apellido">ingrese su apellido</label>
+        <input type="text" name="apellido" id="apellido">
+
+        <label for="email">direccion de email</label>
+        <input type="email" name="email" id="email">
+
+        <label for="clave">ingrese clave</label>
+        <input type="password" name="clave" id="clave">
+
+        <label for="edad">ingrese su edad</label>
+        <input type="number" name="edad" id="edad" min="0" max="100">
+
+        <label for="fecha de nacimiento">ingrese su fecha de nacimiento</label>
+        <input type="date" name="nacimiento" id="nacimiento">
+
+        <label for="comida">comida ñoquis</label>
+        <input type="radio" name="comida" id="comida" value="ñoquis">
+
+        <label for="comida1">comida ceviche</label>
+        <input type="radio" name="comida" id="comida1" value="ceviche">
+
+        <label for="comida2">comida panchos</label>
+        <input type="radio" name="comida" id="comida2" value="panchos">
+
+        <label for="futbol">futbol</label>
+        <input type="checkbox" name="futbol" id="futbol">
+
+        <label for="natacion">natacion</label>
+        <input type="checkbox" name="natacion" id="natacion">
+
+        <label for="color">paleta de colores</label>
+        <input type="color" name="color" id="color">
+
+        <label for="archivo">subir un archivo</label>
+        <input type="file" name="archivo" id="archivo">
+
+        <h3>selector de una lista</h3>
+        <p>me ayuda a elegir un elemento en una lista de opciones</p>
+
+        <label for="equipos">selecionar un equipo</label>
+        <select name="equipos" id="equipos">
+            <option value="">seleccione un eqquipo</option>
+            <option value="river">river plate</option>
+            <option value="huracan">huracan</option>
+        </select>
+        <input type="submit" value="enviar">
+    </form>
+</body>
+
+</html>
